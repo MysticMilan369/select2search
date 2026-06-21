@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Temp files
+/tmp/circle2search_*
+# (Screenshots go to ~/Pictures or /tmp, so we don't need a blanket *.png ignore)
+
+# IDE
+.vscode/
+.idea/
